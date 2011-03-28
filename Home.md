@@ -1,7 +1,7 @@
 # Overview
 
-This project is focus on building a comprehensive benchamrk for comparing time and space efficiency of open source compression codecs on JVM platform.
-Codecs to include need to be accesible from Java (and thereby from any JVM language) via either pure Java interface or JNI; and need to support either basic block mode (byte array in, byte array out), or streaming code (InputStream in, OutputStream out).
+This project is focus on building a comprehensive benchmark for comparing time and space efficiency of open source compression codecs on JVM platform.
+Codecs to include need to be accessible from Java (and thereby from any JVM language) via either pure Java interface or JNI; and need to support either basic block mode (byte array in, byte array out), or streaming code (InputStream in, OutputStream out).
 
 Benchmark suite is based on [Japex framework](http://japex.java.net/).
 
@@ -49,14 +49,14 @@ Here are some example results we have collected, to give an idea of what kind of
 Tests were run as single-threaded test on 2.5 GHz mini-Mac.
 
 * Calgary corpus:
-   * [Compress](/ning/jvm-compressor-benchmark/tree/gh-pages/results/calgary-compress-2001-03-26/index.html)
-   * [Uncompress](/ning/jvm-compressor-benchmark/tree/gh-pages/results/calgary-uncompress-2001-03-26/index.html)
-   * [Compress/Uncompress](/ning/jvm-compressor-benchmark/tree/gh-pages/results/calgary-2001-03-26/index.html)
+   * [Compress](/ning/jvm-compressor-benchmark/results/calgary-compress-2001-03-26/index.html)
+   * [Uncompress](/ning/jvm-compressor-benchmark/results/calgary-uncompress-2001-03-26/index.html)
+   * [Compress/Uncompress](/ning/jvm-compressor-benchmark/results/calgary-2001-03-26/index.html)
 * Canterbury corpus:
-   * [Compress/Uncompress](/ning/jvm-compressor-benchmark/tree/gh-pages/results/canterbury-2001-03-25/index.html)
+   * [Compress/Uncompress](/ning/jvm-compressor-benchmark/results/canterbury-2001-03-25/index.html)
 * Maximum compress:
-   * [Compress](/ning/jvm-compressor-benchmark/tree/gh-pages/results/maxcomp-compress-2001-03-26/index.html)
-   * [Uncompress](/ning/jvm-compressor-benchmark/tree/gh-pages/results/maxcomp-uncompress-2001-03-26/index.html)
-   * [Compress/Uncompress](/ning/jvm-compressor-benchmark/tree/gh-pages/results/maxcomp-2001-03-27/index.html)
+   * [Compress](/ning/jvm-compressor-benchmark/results/maxcomp-compress-2001-03-26/index.html)
+   * [Uncompress](/ning/jvm-compressor-benchmark/results/maxcomp-uncompress-2001-03-26/index.html)
+   * [Compress/Uncompress](/ning/jvm-compressor-benchmark/results/maxcomp-2001-03-27/index.html)
 * QuickLZ:
-   * [Compress/Uncompress](/ning/jvm-compressor-benchmark/tree/gh-pages/results/quicklz-2001-03-26/index.html)
+   * [Compress/Uncompress](/ning/jvm-compressor-benchmark/results/quicklz-2001-03-26/index.html)
