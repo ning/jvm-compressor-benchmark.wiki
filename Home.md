@@ -49,14 +49,14 @@ Here are some example results we have collected, to give an idea of what kind of
 Tests were run as single-threaded test on 2.5 GHz mini-Mac.
 
 * Calgary corpus:
-   * [Compress](/ning/jvm-compressor-benchmark/results/calgary-compress-2001-03-26/index.html)
-   * [Uncompress](/ning/jvm-compressor-benchmark/results/calgary-uncompress-2001-03-26/index.html)
-   * [Compress/Uncompress](/ning/jvm-compressor-benchmark/results/calgary-2001-03-26/index.html)
+   * [Compress](http://ning.github.com/jvm-compressor-benchmark/results/calgary-compress-2001-03-26/index.html)
+   * [Uncompress](http://ning.github.com/jvm-compressor-benchmark/results/calgary-uncompress-2001-03-26/index.html)
+   * [Compress/Uncompress](http://ning.github.com/jvm-compressor-benchmark/results/calgary-2001-03-26/index.html)
 * Canterbury corpus:
-   * [Compress/Uncompress](/ning/jvm-compressor-benchmark/results/canterbury-2001-03-25/index.html)
+   * [Compress/Uncompress](http://ning.github.com/jvm-compressor-benchmark/results/canterbury-2001-03-25/index.html)
 * Maximum compress:
-   * [Compress](/ning/jvm-compressor-benchmark/results/maxcomp-compress-2001-03-26/index.html)
-   * [Uncompress](/ning/jvm-compressor-benchmark/results/maxcomp-uncompress-2001-03-26/index.html)
-   * [Compress/Uncompress](/ning/jvm-compressor-benchmark/results/maxcomp-2001-03-27/index.html)
+   * [Compress]((http://ning.github.com/jvm-compressor-benchmark/results/maxcomp-compress-2001-03-26/index.html)
+   * [Uncompress]((http://ning.github.com/jvm-compressor-benchmark/results/maxcomp-uncompress-2001-03-26/index.html)
+   * [Compress/Uncompress]((http://ning.github.com/jvm-compressor-benchmark/results/maxcomp-2001-03-27/index.html)
 * QuickLZ:
-   * [Compress/Uncompress](/ning/jvm-compressor-benchmark/results/quicklz-2001-03-26/index.html)
+   * [Compress/Uncompress]((http://ning.github.com/jvm-compressor-benchmark/results/quicklz-2001-03-26/index.html)
