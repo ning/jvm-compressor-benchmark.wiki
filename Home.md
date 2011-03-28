@@ -38,11 +38,25 @@ To participate in discussions of benchmark suite, results, and other things rela
 
 We have tried to make use of existing de-facto standard test suites, including:
 
-* [http://corpus.canterbury.ac.nz/descriptions/#calgary](Calgary corpus): 18 test files from
-* [http://corpus.canterbury.ac.nz/descriptions/#cantrbry](Canterbury corpus): 11 test files
-* [http://www.maximumcompression.com](Maximum Compression): 10 test files
-* [http://www.quicklz.com/bench.html](QuickLZ): 5 test files ("NotTheMusic.mp4" was left out as pathological case which skews decompress speed; and is already covered by samples in other data sets)
+* Calgary corpus ([http://corpus.canterbury.ac.nz/descriptions/#calgary](Calgary corpus)): 18 test files from
+* Canterbury corpus ([http://corpus.canterbury.ac.nz/descriptions/#cantrbry](Canterbury corpus)): 11 test files
+* Maximum Compression ([http://www.maximumcompression.com](Maximum Compression)): 10 test files
+* QuickLZ ([http://www.quicklz.com/bench.html](QuickLZ)): 5 test files ("NotTheMusic.mp4" was left out as pathological case which skews decompress speed; and is already covered by samples in other data sets)
 
 ## Results
 
+Here are some example results we have collected, to give an idea of what kind of performance to expect.
+Tests were run as single-threaded test on 2.5 GHz mini-Mac.
 
+* Calgary corpus:
+** Compress:
+** Uncompress:
+** Compress/Uncompress:
+* Canterbury corpus:
+** Compress/Uncompress:
+* Maximum compress:
+** Compress:
+** Uncompress:
+** Compress/Uncompress:
+* QuickLZ:
+** Compress/Uncompress:
