@@ -30,7 +30,7 @@ These included
 
 To access source, just clone project: https://github.com/ning/jvm-compressor-benchmark
 
-To participate in discussions of benchmark suite, results, and other things related to compression performance, please join our [http://groups.google.com/group/jvm-compressor-benchmark](discussion group)
+To participate in discussions of benchmark suite, results, and other things related to compression performance, please join our [discussion group](http://groups.google.com/group/jvm-compressor-benchmark)
 
 ## Test data sets
 
