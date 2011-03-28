@@ -49,14 +49,14 @@ Here are some example results we have collected, to give an idea of what kind of
 Tests were run as single-threaded test on 2.5 GHz mini-Mac.
 
 * Calgary corpus:
-   * [Compress](https://github.com/ning/jvm-compressor-benchmark/tree/master/published/calgary-compress-2001-03-26/index.html)
-   * [Uncompress](https://github.com/ning/jvm-compressor-benchmark/tree/master/published/calgary-uncompress-2001-03-26/index.html)
-   * [Compress/Uncompress](https://github.com/ning/jvm-compressor-benchmark/tree/master/published/calgary-2001-03-26/index.html)
+   * [Compress](/ning/jvm-compressor-benchmark/tree/gh-pages/results/calgary-compress-2001-03-26/index.html)
+   * [Uncompress](/ning/jvm-compressor-benchmark/tree/gh-pages/results/calgary-uncompress-2001-03-26/index.html)
+   * [Compress/Uncompress](/ning/jvm-compressor-benchmark/tree/gh-pages/results/calgary-2001-03-26/index.html)
 * Canterbury corpus:
-   * [Compress/Uncompress](https://github.com/ning/jvm-compressor-benchmark/tree/master/published/canterbury-2001-03-25/index.html)
+   * [Compress/Uncompress](/ning/jvm-compressor-benchmark/tree/gh-pages/results/canterbury-2001-03-25/index.html)
 * Maximum compress:
-   * [Compress](https://github.com/ning/jvm-compressor-benchmark/tree/master/published/maxcomp-compress-2001-03-26/index.html)
-   * [Uncompress](https://github.com/ning/jvm-compressor-benchmark/tree/master/published/maxcomp-uncompress-2001-03-26/index.html)
-   * [Compress/Uncompress](https://github.com/ning/jvm-compressor-benchmark/tree/master/published/maxcomp-2001-03-27/index.html)
+   * [Compress](/ning/jvm-compressor-benchmark/tree/gh-pages/results/maxcomp-compress-2001-03-26/index.html)
+   * [Uncompress](/ning/jvm-compressor-benchmark/tree/gh-pages/results/maxcomp-uncompress-2001-03-26/index.html)
+   * [Compress/Uncompress](/ning/jvm-compressor-benchmark/tree/gh-pages/results/maxcomp-2001-03-27/index.html)
 * QuickLZ:
-   * [Compress/Uncompress](https://github.com/ning/jvm-compressor-benchmark/tree/master/published/quicklz-2001-03-26/index.html)
+   * [Compress/Uncompress](/ning/jvm-compressor-benchmark/tree/gh-pages/results/quicklz-2001-03-26/index.html)
