@@ -49,9 +49,9 @@ Here are some example results we have collected, to give an idea of what kind of
 Tests were run as single-threaded test on 2.5 GHz mini-Mac.
 
 * Calgary corpus:
-** Compress:
-** Uncompress:
-** Compress/Uncompress:
+** Compress: [https://github.com/ning/jvm-compressor-benchmark/tree/master/published/calgary-compress-2001-03-26]()
+** Uncompress: [https://github.com/ning/jvm-compressor-benchmark/tree/master/published/calgary-uncompress-2001-03-26]()
+** Compress/Uncompress: [https://github.com/ning/jvm-compressor-benchmark/tree/master/published/calgary-2001-03-26]()
 * Canterbury corpus:
 ** Compress/Uncompress:
 * Maximum compress:
