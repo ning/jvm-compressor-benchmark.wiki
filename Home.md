@@ -1,10 +1,47 @@
-Welcome to the jvm-compressor-benchmark wiki!
+# Overview
 
-## Basics
+This project is focus on building a comprehensive benchamrk for comparing time and space efficiency of open source compression codecs on JVM platform.
+Codecs to include need to be accesible from Java (and thereby from any JVM language) via either pure Java interface or JNI; and need to support either basic block mode (byte array in, byte array out), or streaming code (InputStream in, OutputStream out).
 
-JVM compressor benchmark is a simple Java test suite that compares time- and space-efficiency of data compressor lirbar
+Benchmark suite is based on Japex framework (http://japex.java.net/).
+
+In addition to benchmark itself, we also provide access to set of benchmark results, which can be used for overview of general performance patterns for standard test suites. It is recommended, however, to run tests yourself since they vary depending on platform. In addition, to get more accurate understanding of how results apply to your use case(s), the best thing to do is to collect specific set of test data that reflects your usage, and run tests over this.
+
+# Codecs included
+
+Currently following codecs are included in distribution:
+
+* LZF from [https://github.com/ning/compress] (block and streaming modes)
+* QuickLZ from [http://www.quicklz.com/] (block mode)
+* Gzip: both JDK, and JCraft ones (streaming mode)
+* Bzip2 from commons-compression (streaming mode)
+
+Since there are two basic compression modes (block mode, streaming mode), there are either one or two tests per codec.
+
+In addition to codecs included, we are aware of other JVM codecs that we can not yet support (due to API or licensing); as well as codecs for which a JVM-accessible version may be forthcoming.
+These included
+
+* FastLZ (http://www.fastlz.org/): no Java version
+* LZMA by 7-zip (http://www.7-zip.org/sdk.html): Java version exists, but API not streaming (only supports reading via InputStream AND writing to OutputStream; which works for encoding files but not for many other use cases)
+* LZO (from http://www.oberhumer.com/opensource/lzo/): only Java decompressor, no compressor (test suite needs both, to generate compressed data for decompression)
+* Snappy (http://code.google.com/p/snappy/): no Java version or JNI wrapper (yet?)
+
+# Getting involved
+
+To access source, just clone project: https://github.com/ning/jvm-compressor-benchmark
+
+To participate in discussions of benchmark suite, results, and other things related to compression performance, please join our [http://groups.google.com/group/jvm-compressor-benchmark](discussion group)
 
 ## Test data sets
+
+# Test data used
+
+We have tried to make use of existing de-facto standard test suites, including:
+
+* [http://corpus.canterbury.ac.nz/descriptions/#calgary](Calgary corpus): 18 test files from
+* [http://corpus.canterbury.ac.nz/descriptions/#cantrbry](Canterbury corpus): 11 test files
+* [http://www.maximumcompression.com](Maximum Compression): 10 test files
+* [http://www.quicklz.com/bench.html](QuickLZ): 5 test files ("NotTheMusic.mp4" was left out as pathological case which skews decompress speed; and is already covered by samples in other data sets)
 
 ## Results
 
