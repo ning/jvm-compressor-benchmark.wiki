@@ -48,6 +48,8 @@ We have tried to make use of existing de-facto standard test suites, including:
 Here are some example results we have collected, to give an idea of what kind of performance to expect.
 Tests were run as single-threaded test on 2.5 GHz mini-Mac.
 
+NOTE: although measurement have "TPS" in them, actual unit for second bar is "MB/sec"; this is an annoying Japex issue. "Size %" is correct, and indicates that the other measurement is for relative size of compressed result compared to original file size.
+
 * Calgary corpus:
    * [Compress](http://ning.github.com/jvm-compressor-benchmark/results/calgary-compress-2011-03-26/index.html)
    * [Uncompress](http://ning.github.com/jvm-compressor-benchmark/results/calgary-uncompress-2011-03-26/index.html)
