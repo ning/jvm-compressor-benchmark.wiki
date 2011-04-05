@@ -15,7 +15,7 @@ Currently following codecs are included in distribution:
 * [QuickLZ](http://www.quicklz.com/) (block mode)
 * Gzip: JDK, [JCraft](http://www.jcraft.com/jzlib/) (streaming mode)
 * [Bzip2 from commons-compression](http://commons.apache.org/compress/) (streaming mode)
-* [Snappy](http://code.google.com/p/snappy-java/) (Java JNI wrapper over [native Snappy](http://code.google.com/p/snappy/))
+* [Snappy](http://code.google.com/p/snappy-java/) (Java JNI wrapper over [native Snappy](http://code.google.com/p/snappy/)) (block mode; streaming will be added soon)
 
 Since there are two basic compression modes (block mode, streaming mode), there are either one or two tests per codec.
 
