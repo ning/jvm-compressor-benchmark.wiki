@@ -51,14 +51,14 @@ Tests were run as single-threaded test on 2.5 GHz mini-Mac.
 NOTE: although measurement have "TPS" in them, actual unit for second bar is "MB/sec"; this is an annoying Japex issue. "Size %" is correct, and indicates that the other measurement is for relative size of compressed result compared to original file size.
 
 * Calgary corpus:
-   * [Compress](http://ning.github.com/jvm-compressor-benchmark/results/calgary-compress-2011-03-26/index.html)
-   * [Uncompress](http://ning.github.com/jvm-compressor-benchmark/results/calgary-uncompress-2011-03-26/index.html)
-   * [Compress/Uncompress](http://ning.github.com/jvm-compressor-benchmark/results/calgary-2011-03-26/index.html)
+   * [Compress](http://ning.github.com/jvm-compressor-benchmark/results/calgary-compress-2011-04-04/index.html)
+   * [Uncompress](http://ning.github.com/jvm-compressor-benchmark/results/calgary-uncompress-2011-04-04/index.html)
+   * [Compress/Uncompress](http://ning.github.com/jvm-compressor-benchmark/results/calgary-2011-04-04/index.html)
 * Canterbury corpus:
-   * [Compress/Uncompress](http://ning.github.com/jvm-compressor-benchmark/results/canterbury-2011-03-25/index.html)
+   * [Compress/Uncompress](http://ning.github.com/jvm-compressor-benchmark/results/canterbury-2011-04-04/index.html)
 * Maximum compress:
-   * [Compress](http://ning.github.com/jvm-compressor-benchmark/results/maxcomp-compress-2011-03-26/index.html)
-   * [Uncompress](http://ning.github.com/jvm-compressor-benchmark/results/maxcomp-uncompress-2011-03-26/index.html)
-   * [Compress/Uncompress](http://ning.github.com/jvm-compressor-benchmark/results/maxcomp-2011-03-27/index.html)
+   * [Compress](http://ning.github.com/jvm-compressor-benchmark/results/maxcomp-compress-2011-04-04/index.html)
+   * [Uncompress](http://ning.github.com/jvm-compressor-benchmark/results/maxcomp-uncompress-2011-04-04/index.html)
+   * [Compress/Uncompress](http://ning.github.com/jvm-compressor-benchmark/results/maxcomp-2011-04-04/index.html)
 * QuickLZ:
    * [Compress/Uncompress](http://ning.github.com/jvm-compressor-benchmark/results/quicklz-2011-03-26/index.html)
