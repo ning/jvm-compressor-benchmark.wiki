@@ -13,8 +13,9 @@ Currently following codecs are included in distribution:
 
 * [LZF](https://github.com/ning/compress) (block and streaming modes)
 * [QuickLZ](http://www.quicklz.com/) (block mode)
-* Gzip: both JDK, and JCraft ones (streaming mode)
-* Bzip2 from commons-compression (streaming mode)
+* Gzip: JDK, [JCraft](http://www.jcraft.com/jzlib/) (streaming mode)
+* [Bzip2 from commons-compression](http://commons.apache.org/compress/) (streaming mode)
+* [Snappy](http://code.google.com/p/snappy-java/) (Java JNI wrapper over [native Snappy](http://code.google.com/p/snappy/))
 
 Since there are two basic compression modes (block mode, streaming mode), there are either one or two tests per codec.
 
@@ -24,7 +25,6 @@ These included
 * [FastLZ](http://www.fastlz.org/): no Java version
 * [LZMA by 7-zip](http://www.7-zip.org/sdk.html): Java version exists, but API not streaming (only supports reading via InputStream AND writing to OutputStream; which works for encoding files but not for many other use cases)
 * [LZO](from http://www.oberhumer.com/opensource/lzo/): only Java decompressor, no compressor (test suite needs both, to generate compressed data for decompression)
-* [Snappy](http://code.google.com/p/snappy/): no Java version or JNI wrapper (yet?)
 
 # Getting involved
 
