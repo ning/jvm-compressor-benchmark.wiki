@@ -63,4 +63,7 @@ NOTE: although measurement have "TPS" in them, actual unit for second bar is "MB
    * [Uncompress](http://ning.github.com/jvm-compressor-benchmark/results/maxcomp-uncompress-2011-04-04/index.html)
    * [Compress/Uncompress](http://ning.github.com/jvm-compressor-benchmark/results/maxcomp-2011-04-04/index.html)
 * QuickLZ:
+   * [Compress](http://ning.github.com/jvm-compressor-benchmark/results/quicklz-compress-2011-04-04/index.html)
+   * [Uncompress](http://ning.github.com/jvm-compressor-benchmark/results/quicklz-uncompress-2011-04-04/index.html)
    * [Compress/Uncompress](http://ning.github.com/jvm-compressor-benchmark/results/quicklz-2011-04-04/index.html)
+
