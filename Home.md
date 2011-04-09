@@ -16,6 +16,8 @@ Currently following codecs are included in distribution:
 * Gzip: JDK, [JCraft](http://www.jcraft.com/jzlib/) (streaming mode)
 * [Bzip2 from commons-compression](http://commons.apache.org/compress/) (streaming mode)
 * [Snappy](http://code.google.com/p/snappy-java/) (Java JNI wrapper over [native Snappy](http://code.google.com/p/snappy/)) (block mode; streaming will be added soon)
+* [LZMA](http://www.7-zip.org/sdk.html) by 7zip (block mode)
+ * note: due to API impedance, full buffering is done; so implementation is bit sub-optimal. However, since this is a slow algorithm/codec (relatively speaking), its effects should not be drastic.
 
 Since there are two basic compression modes (block mode, streaming mode), there are either one or two tests per codec.
 
