@@ -21,12 +21,16 @@ Currently following codecs are included in distribution:
 
 Since there are two basic compression modes (block mode, streaming mode), there are either one or two tests per codec.
 
+There is work in progress to possibly include:
+
+* [LZMA-Java], a derivative of 7zip's codec; cleaner (wrt Java), maintained
+* [LZO-Java](https://github.com/Karmasphere/lzo-java), pure Java version of LZO
+
 In addition to codecs included, we are aware of other JVM codecs that we can not yet support (due to API or licensing); as well as codecs for which a JVM-accessible version may be forthcoming.
 These included
 
 * [FastLZ](http://www.fastlz.org/): no Java version
-* [LZMA by 7-zip](http://www.7-zip.org/sdk.html): Java version exists, but API not streaming (only supports reading via InputStream AND writing to OutputStream; which works for encoding files but not for many other use cases)
-* [LZO](from http://www.oberhumer.com/opensource/lzo/): only Java decompressor, no compressor (test suite needs both, to generate compressed data for decompression)
+* [LZO by oberhumer](from http://www.oberhumer.com/opensource/lzo/): only Java decompressor, no compressor (test suite needs both, to generate compressed data for decompression)
 
 # Getting involved
 
