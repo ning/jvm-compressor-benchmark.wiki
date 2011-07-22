@@ -16,21 +16,21 @@ Currently following codecs are included in distribution:
 * Gzip: JDK, [JCraft](http://www.jcraft.com/jzlib/) (streaming mode)
 * [Bzip2 from commons-compression](http://commons.apache.org/compress/) (streaming mode)
 * [Snappy](http://code.google.com/p/snappy-java/) (Java JNI wrapper over [native Snappy](http://code.google.com/p/snappy/)) (block mode; streaming will be added soon)
-* [LZMA](http://www.7-zip.org/sdk.html) by 7zip (block mode)
- * note: due to API impedance, full buffering is done; so implementation is bit sub-optimal. However, since this is a slow algorithm/codec (relatively speaking), its effects should not be drastic.
+* LZMA:
+ * [LZMA by 7zip](http://www.7-zip.org/sdk.html) by 7zip (block mode)
+        * note: due to API impedance, full buffering is done; so implementation is bit sub-optimal. However, since this is a slow algorithm/codec (relatively speaking), its effects should not be drastic.
+   * [LZMA-java](https://github.com/jponge/lzma-java) (streaming)
+       * note: new (2011/7) addition,  not yet included in results
+* [LZO-java](https://github.com/Karmasphere/lzo-java) (streaming, may add block)
+ * note: not the 'original' codec by Oberhumer, as it only has Java decompressor
+ * note: new (2011/7) addition,  not yet included in results
 
 Since there are two basic compression modes (block mode, streaming mode), there are either one or two tests per codec.
-
-There is work in progress to possibly include:
-
-* [LZMA-Java], a derivative of 7zip's codec; cleaner (wrt Java), maintained
-* [LZO-Java](https://github.com/Karmasphere/lzo-java), pure Java version of LZO
 
 In addition to codecs included, we are aware of other JVM codecs that we can not yet support (due to API or licensing); as well as codecs for which a JVM-accessible version may be forthcoming.
 These included
 
 * [FastLZ](http://www.fastlz.org/): no Java version
-* [LZO by oberhumer](from http://www.oberhumer.com/opensource/lzo/): only Java decompressor, no compressor (test suite needs both, to generate compressed data for decompression)
 
 # Getting involved
 
