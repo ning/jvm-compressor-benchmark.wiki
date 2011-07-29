@@ -54,22 +54,30 @@ We have tried to make use of existing de-facto standard test suites, including:
 Here are some example results we have collected, to give an idea of what kind of performance to expect.
 Tests were run as single-threaded test on 2.5 GHz mini-Mac.
 
+Beyond data sets (implied by name), there are 3 sets of results:
+
+* Compress tests compression speed
+* Uncompress tests uncompression speed
+* Rountrip tests compress-then-uncompress ("roundtrip") performance
+
+so that you can choose kind of testing that is closest to your operation (since some systems only compress or uncompress data; whereas others do both)
+
 NOTE: although measurement have "TPS" in them, actual unit for second bar is "MB/sec"; this is an annoying Japex issue. "Size %" is correct, and indicates that the other measurement is for relative size of compressed result compared to original file size.
 
 * Calgary corpus:
-   * [Compress](http://ning.github.com/jvm-compressor-benchmark/results/calgary-compress-2011-04-04/index.html)
-   * [Uncompress](http://ning.github.com/jvm-compressor-benchmark/results/calgary-uncompress-2011-04-04/index.html)
-   * [Compress/Uncompress](http://ning.github.com/jvm-compressor-benchmark/results/calgary-2011-04-04/index.html)
+   * [Compress](http://ning.github.com/jvm-compressor-benchmark/results/calgary-compress-2011-07-28/index.html)
+   * [Uncompress](http://ning.github.com/jvm-compressor-benchmark/results/calgary-uncompress-2011-07-28/index.html)
+   * [Roundtrip](http://ning.github.com/jvm-compressor-benchmark/results/calgary-roundtrip-2011-07-28/index.html)
 * Canterbury corpus:
-   * [Compress](http://ning.github.com/jvm-compressor-benchmark/results/canterbury-compress-2011-04-04/index.html)
-   * [Uncompress](http://ning.github.com/jvm-compressor-benchmark/results/canterbury-uncompress-2011-04-04/index.html)
-   * [Compress/Uncompress](http://ning.github.com/jvm-compressor-benchmark/results/canterbury-2011-04-04/index.html)
+   * [Compress](http://ning.github.com/jvm-compressor-benchmark/results/canterbury-compress-2011-07-28/index.html)
+   * [Uncompress](http://ning.github.com/jvm-compressor-benchmark/results/canterbury-uncompress-2011-07-28/index.html)
+   * [Roundtrip](http://ning.github.com/jvm-compressor-benchmark/results/canterbury-roundtrip-2011-07-28/index.html)
 * Maximum compress:
-   * [Compress](http://ning.github.com/jvm-compressor-benchmark/results/maxcomp-compress-2011-04-04/index.html)
-   * [Uncompress](http://ning.github.com/jvm-compressor-benchmark/results/maxcomp-uncompress-2011-04-04/index.html)
-   * [Compress/Uncompress](http://ning.github.com/jvm-compressor-benchmark/results/maxcomp-2011-04-04/index.html)
+   * [Compress](http://ning.github.com/jvm-compressor-benchmark/results/maxcomp-compress-2011-07-28/index.html)
+   * [Uncompress](http://ning.github.com/jvm-compressor-benchmark/results/maxcomp-uncompress-2011-07-28/index.html)
+   * [Roundtrip](http://ning.github.com/jvm-compressor-benchmark/results/maxcomp-roundtrip-2011-07-28/index.html)
 * QuickLZ:
-   * [Compress](http://ning.github.com/jvm-compressor-benchmark/results/quicklz-compress-2011-04-04/index.html)
-   * [Uncompress](http://ning.github.com/jvm-compressor-benchmark/results/quicklz-uncompress-2011-04-04/index.html)
-   * [Compress/Uncompress](http://ning.github.com/jvm-compressor-benchmark/results/quicklz-2011-04-04/index.html)
+   * [Compress](http://ning.github.com/jvm-compressor-benchmark/results/quicklz-compress-2011-07-28/index.html)
+   * [Uncompress](http://ning.github.com/jvm-compressor-benchmark/results/quicklz-uncompress-2011-07-28/index.html)
+   * [Roundtrip](http://ning.github.com/jvm-compressor-benchmark/results/quicklz-roundtrip-2011-07-28/index.html)
 
