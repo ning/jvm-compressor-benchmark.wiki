@@ -65,17 +65,17 @@ so that you can choose kind of testing that is closest to your operation (since 
 NOTE: although measurement have "TPS" in them, actual unit for second bar is "MB/sec"; this is an annoying Japex issue. "Size %" is correct, and indicates that the other measurement is for relative size of compressed result compared to original file size.
 
 * Calgary corpus:
-   * [Compress](http://ning.github.com/jvm-compressor-benchmark/results/calgary-compress-2011-07-28/index.html)
-   * [Uncompress](http://ning.github.com/jvm-compressor-benchmark/results/calgary-uncompress-2011-07-28/index.html)
-   * [Roundtrip](http://ning.github.com/jvm-compressor-benchmark/results/calgary-roundtrip-2011-07-28/index.html)
+   * [Compress](http://ning.github.com/jvm-compressor-benchmark/results/calgary-compress-2011-08-11/index.html)
+   * [Uncompress](http://ning.github.com/jvm-compressor-benchmark/results/calgary-uncompress-2011-08-11/index.html)
+   * [Roundtrip](http://ning.github.com/jvm-compressor-benchmark/results/calgary-roundtrip-2011-08-11/index.html)
 * Canterbury corpus:
    * [Compress](http://ning.github.com/jvm-compressor-benchmark/results/canterbury-compress-2011-07-28/index.html)
    * [Uncompress](http://ning.github.com/jvm-compressor-benchmark/results/canterbury-uncompress-2011-07-28/index.html)
    * [Roundtrip](http://ning.github.com/jvm-compressor-benchmark/results/canterbury-roundtrip-2011-07-28/index.html)
-* Maximum compress:
-   * [Compress](http://ning.github.com/jvm-compressor-benchmark/results/maxcomp-compress-2011-07-28/index.html)
-   * [Uncompress](http://ning.github.com/jvm-compressor-benchmark/results/maxcomp-uncompress-2011-07-28/index.html)
-   * [Roundtrip](http://ning.github.com/jvm-compressor-benchmark/results/maxcomp-roundtrip-2011-07-28/index.html)
+* Maximum compress: (updated: 2011-08-11)
+   * [Compress](http://ning.github.com/jvm-compressor-benchmark/results/maxcomp-compress-2011-08-11/index.html)
+   * [Uncompress](http://ning.github.com/jvm-compressor-benchmark/results/maxcomp-uncompress-2011-08-11/index.html)
+   * [Roundtrip](http://ning.github.com/jvm-compressor-benchmark/results/maxcomp-roundtrip-2011-08-11/index.html)
 * QuickLZ: (updated: 2011-08-11)
    * [Compress](http://ning.github.com/jvm-compressor-benchmark/results/quicklz-compress-2011-08-11/index.html)
    * [Uncompress](http://ning.github.com/jvm-compressor-benchmark/results/quicklz-uncompress-2011-08-11/index.html)
