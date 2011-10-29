@@ -15,15 +15,15 @@ Currently following codecs are included in distribution:
 * [QuickLZ](http://www.quicklz.com/) (block mode)
 * Gzip: JDK, [JCraft](http://www.jcraft.com/jzlib/) (streaming mode)
 * [Bzip2 from commons-compression](http://commons.apache.org/compress/) (streaming mode)
-* [Snappy](http://code.google.com/p/snappy-java/) (Java JNI wrapper over [native Snappy](http://code.google.com/p/snappy/)) (block mode; streaming will be added soon)
+* [Snappy]:
+ * [Snappy-Java](http://code.google.com/p/snappy-java/) (Java JNI wrapper over [native Snappy](http://code.google.com/p/snappy/)) (block mode tested, streaming available)
+ * [Snappy by Iq80](https://github.com/dain/snappy) (Pure Java implementation) (block and streaming modes)
 * LZMA:
  * [LZMA by 7zip](http://www.7-zip.org/sdk.html) by 7zip (block mode)
         * note: due to API impedance, full buffering is done; so implementation is bit sub-optimal. However, since this is a slow algorithm/codec (relatively speaking), its effects should not be drastic.
    * [LZMA-java](https://github.com/jponge/lzma-java) (streaming)
-       * note: new (2011/7) addition,  not yet included in results
 * [LZO-java](https://github.com/Karmasphere/lzo-java) (streaming, may add block)
  * note: not the 'original' codec by Oberhumer, as it only has Java decompressor
- * note: new (2011/7) addition,  not yet included in results
 
 Since there are two basic compression modes (block mode, streaming mode), there are either one or two tests per codec.
 
@@ -64,20 +64,19 @@ so that you can choose kind of testing that is closest to your operation (since 
 
 NOTE: although measurement have "TPS" in them, actual unit for second bar is "MB/sec"; this is an annoying Japex issue. "Size %" is correct, and indicates that the other measurement is for relative size of compressed result compared to original file size.
 
-* Calgary corpus: (updated: 2011-08-11)
-   * [Compress](http://ning.github.com/jvm-compressor-benchmark/results/calgary-compress-2011-08-11/index.html)
-   * [Uncompress](http://ning.github.com/jvm-compressor-benchmark/results/calgary-uncompress-2011-08-11/index.html)
-   * [Roundtrip](http://ning.github.com/jvm-compressor-benchmark/results/calgary-roundtrip-2011-08-11/index.html)
-* Canterbury corpus: (updated: 2011-08-11)
-   * [Compress](http://ning.github.com/jvm-compressor-benchmark/results/canterbury-compress-2011-08-11/index.html)
-   * [Uncompress](http://ning.github.com/jvm-compressor-benchmark/results/canterbury-uncompress-2011-08-11/index.html)
-   * [Roundtrip](http://ning.github.com/jvm-compressor-benchmark/results/canterbury-roundtrip-2011-08-11/index.html)
-* Maximum compress: (updated: 2011-08-11)
-   * [Compress](http://ning.github.com/jvm-compressor-benchmark/results/maxcomp-compress-2011-08-11/index.html)
-   * [Uncompress](http://ning.github.com/jvm-compressor-benchmark/results/maxcomp-uncompress-2011-08-11/index.html)
-   * [Roundtrip](http://ning.github.com/jvm-compressor-benchmark/results/maxcomp-roundtrip-2011-08-11/index.html)
-* QuickLZ: (updated: 2011-08-11)
-   * [Compress](http://ning.github.com/jvm-compressor-benchmark/results/quicklz-compress-2011-08-11/index.html)
-   * [Uncompress](http://ning.github.com/jvm-compressor-benchmark/results/quicklz-uncompress-2011-08-11/index.html)
-   * [Roundtrip](http://ning.github.com/jvm-compressor-benchmark/results/quicklz-roundtrip-2011-08-11/index.html)
-
+* Calgary corpus: (updated: 2011-10-29)
+   * [Compress](http://ning.github.com/jvm-compressor-benchmark/results/calgary-compress-2011-10-29/index.html)
+   * [Uncompress](http://ning.github.com/jvm-compressor-benchmark/results/calgary-uncompress-2011-10-29/index.html)
+   * [Roundtrip](http://ning.github.com/jvm-compressor-benchmark/results/calgary-roundtrip-2011-10-29/index.html)
+* Canterbury corpus: (updated: 2011-10-29)
+   * [Compress](http://ning.github.com/jvm-compressor-benchmark/results/canterbury-compress-2011-10-29/index.html)
+   * [Uncompress](http://ning.github.com/jvm-compressor-benchmark/results/canterbury-uncompress-2011-10-29/index.html)
+   * [Roundtrip](http://ning.github.com/jvm-compressor-benchmark/results/canterbury-roundtrip-2011-10-29/index.html)
+* Maximum compress: (updated: 2011-10-29)
+   * [Compress](http://ning.github.com/jvm-compressor-benchmark/results/maxcomp-compress-2011-10-29/index.html)
+   * [Uncompress](http://ning.github.com/jvm-compressor-benchmark/results/maxcomp-uncompress-2011-10-29/index.html)
+   * [Roundtrip](http://ning.github.com/jvm-compressor-benchmark/results/maxcomp-roundtrip-2011-10-29/index.html)
+* QuickLZ: (updated: 2011-10-29)
+   * [Compress](http://ning.github.com/jvm-compressor-benchmark/results/quicklz-compress-2011-10-29/index.html)
+   * [Uncompress](http://ning.github.com/jvm-compressor-benchmark/results/quicklz-uncompress-2011-10-29/index.html)
+   * [Roundtrip](http://ning.github.com/jvm-compressor-benchmark/results/quicklz-roundtrip-2011-10-29/index.html)
