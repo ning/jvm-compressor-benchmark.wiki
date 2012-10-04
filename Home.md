@@ -1,15 +1,15 @@
 # Overview
 
-This project is focus on building a comprehensive benchmark for comparing time and space efficiency of open source compression codecs on JVM platform.
+This project is focused on building a comprehensive benchmark for comparing the time and space efficiency of open source compression codecs on the JVM platform.
 Codecs to include need to be accessible from Java (and thereby from any JVM language) via either pure Java interface or JNI; and need to support either basic block mode (byte array in, byte array out), or streaming code (InputStream in, OutputStream out).
 
 Benchmark suite is based on [Japex framework](http://japex.java.net/).
 
-In addition to benchmark itself, we also provide access to set of benchmark results, which can be used for overview of general performance patterns for standard test suites. It is recommended, however, to run tests yourself since they vary depending on platform. In addition, to get more accurate understanding of how results apply to your use case(s), the best thing to do is to collect specific set of test data that reflects your usage, and run tests over this.
+In addition to the benchmark itself, we also provide access to a set of benchmark results, which can be used for an overview of the general performance patterns for standard test suites. It is recommended, however, to run the tests yourself since the results vary depending on the platform. In addition, to get a more accurate understanding of how results apply to your use case(s), the best thing to do is to collect a specific set of test data that reflects your usage, and run the tests using that data.
 
 # Codecs included
 
-Currently following codecs are included in distribution:
+Currently the following codecs are included in the distribution:
 
 * [LZF](https://github.com/ning/compress) (block and streaming modes) - 0.8.4
 * [QuickLZ](http://www.quicklz.com/) (block mode)
@@ -27,14 +27,14 @@ Currently following codecs are included in distribution:
 
 Since there are two basic compression modes (block mode, streaming mode), there are either one or two tests per codec.
 
-In addition to codecs included, we are aware of other JVM codecs that we can not yet support (due to API or licensing); as well as codecs for which a JVM-accessible version may be forthcoming.
-These included
+In addition to the codecs included, we are aware of other JVM codecs that we can not yet support (due to API or licensing); as well as codecs for which a JVM-accessible version may be forthcoming.
+These include
 
 * [FastLZ](http://www.fastlz.org/): no Java version
 
 # Getting involved
 
-To access source, just clone project: https://github.com/ning/jvm-compressor-benchmark
+To access the source, just clone project: https://github.com/ning/jvm-compressor-benchmark
 
 To participate in discussions of benchmark suite, results, and other things related to compression performance, please join our [discussion group](http://groups.google.com/group/jvm-compressor-benchmark)
 
@@ -62,7 +62,7 @@ Beyond data sets (implied by name), there are 3 sets of results:
 
 so that you can choose kind of testing that is closest to your operation (since some systems only compress or uncompress data; whereas others do both)
 
-NOTE: although measurement have "TPS" in them, actual unit for second bar is "MB/sec"; this is an annoying Japex issue. "Size %" is correct, and indicates that the other measurement is for relative size of compressed result compared to original file size.
+NOTE: although the measurements have "TPS" in them, the actual unit for second bar is "MB/sec"; this is an annoying Japex issue. "Size %" is correct, and indicates that the other measurement is for relative size of compressed result compared to original file size.
 
 * Calgary corpus: (updated: 2011-11-24)
    * [Compress](http://ning.github.com/jvm-compressor-benchmark/results/calgary-compress-2011-11-24/index.html)
