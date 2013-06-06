@@ -65,8 +65,9 @@ so that you can choose kind of testing that is closest to your operation (since 
 NOTE: although the measurements have "TPS" in them, the actual unit for second bar is "MB/sec"; this is an annoying Japex issue. "Size %" is correct, and indicates that the other measurement is for relative size of compressed result compared to original file size.
 
 * Calgary corpus: (updated: 2011-11-24)
-   * [Compress](http://ning.github.com/jvm-compressor-benchmark/results/calgary-compress-2011-11-24/index.html)
-   * [Uncompress](http://ning.github.com/jvm-compressor-benchmark/results/calgary-uncompress-2011-11-24/index.html)
+   * [Compress](http://ning.github.com/jvm-compressor-benchmark/results/calgary/compress-2013-06-05/index.html) (older: [2011/11](http://ning.github.com/jvm-compressor-benchmark/results/calgary-compress-2011-11-24/index.html)
+   * [Uncompress](http://ning.github.com/jvm-compressor-benchmark/results/calgary/uncompress-2013-06-05/index.html) (older: [2011/11](http://ning.github.com/jvm-compressor-benchmark/results/calgary-uncompress-2011-11-24/index.html)
+
    * [Roundtrip](http://ning.github.com/jvm-compressor-benchmark/results/calgary-roundtrip-2011-11-24/index.html)
 * Canterbury corpus: (updated: 2011-11-24)
    * [Compress](http://ning.github.com/jvm-compressor-benchmark/results/canterbury-compress-2011-11-24/index.html)
