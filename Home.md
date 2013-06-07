@@ -11,7 +11,7 @@ In addition to the benchmark itself, we also provide access to a set of benchmar
 
 Currently the following codecs are included in the distribution:
 
-* [LZF](https://github.com/ning/compress) (block and streaming modes) - 0.8.4
+* [LZF](https://github.com/ning/compress) (block and streaming modes) - 0.9.8
 * [QuickLZ](http://www.quicklz.com/) (block mode)
 * Gzip: JDK, [JCraft](http://www.jcraft.com/jzlib/) (streaming mode)
 * [Bzip2 from commons-compression](http://commons.apache.org/compress/) (streaming mode)
@@ -22,10 +22,16 @@ Currently the following codecs are included in the distribution:
  * [LZMA by 7zip](http://www.7-zip.org/sdk.html) by 7zip (block mode)
         * note: due to API impedance, full buffering is done; so implementation is bit sub-optimal. However, since this is a slow algorithm/codec (relatively speaking), its effects should not be drastic.
    * [LZMA-java](https://github.com/jponge/lzma-java) (streaming)
+       * note: since no faster than native version, not included in standard results
 * [LZO-java](https://github.com/Karmasphere/lzo-java) (streaming, may add block)
  * note: not the 'original' codec by Oberhumer, as it only has Java decompressor
+* LZ4:
+    * JNI-based [native LZ4](http://code.google.com/p/lz4/) (block mode)
+    * Pure java [lz4-java](https://github.com/jpountz/lz4-java) (block mode)
 
-Since there are two basic compression modes (block mode, streaming mode), there are either one or two tests per codec.
+Since there are two basic compression modes (block mode, streaming mode), there are either one or two tests per codec. In addition there may be other variations, such as "safe vs unsafe" operations (use of `sun.misc.Unsafe` or not).
+
+Note that due to limitations in result readability as well as test runtime, not all combinations of all codecs are included in standard results.
 
 In addition to the codecs included, we are aware of other JVM codecs that we can not yet support (due to API or licensing); as well as codecs for which a JVM-accessible version may be forthcoming.
 These include
