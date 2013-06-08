@@ -73,7 +73,7 @@ NOTE: although the measurements have "TPS" in them, the actual unit for second b
 ### Calgary corpus
 
 * Current results (2013/06) -- 2.5GHz mini-Mac, Java7
-    * [Compress](http://ning.github.com/jvm-compressor-benchmark/results/calgary/compress-2013-06-05/index.html) / [Uncompress](http://ning.github.com/jvm-compressor-benchmark/results/calgary/uncompress-2013-06-05/index.html) / [Roundtrip](http://ning.github.com/jvm-compressor-benchmark/results/calgary/roundtrip-2013-06-06/index.html)
+    * [Compress](http://ning.github.com/jvm-compressor-benchmark/results/calgary/compress-2013-06-06/index.html) / [Uncompress](http://ning.github.com/jvm-compressor-benchmark/results/calgary/uncompress-2013-06-05/index.html) / [Roundtrip](http://ning.github.com/jvm-compressor-benchmark/results/calgary/roundtrip-2013-06-06/index.html)
 * Older
     * 2011/11: [Compress](http://ning.github.com/jvm-compressor-benchmark/results/calgary-compress-2011-11-24/index.html) / [Uncompress](http://ning.github.com/jvm-compressor-benchmark/results/calgary-uncompress-2011-11-24/index.html) / [Roundtrip](http://ning.github.com/jvm-compressor-benchmark/results/calgary-roundtrip-2011-11-24/index.html)
 
