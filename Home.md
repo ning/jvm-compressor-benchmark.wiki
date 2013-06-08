@@ -81,6 +81,7 @@ NOTE: although the measurements have "TPS" in them, the actual unit for second b
 
 * Current results (2013/06) -- 2.5GHz mini-Mac, Java7
     * [Compress](http://ning.github.com/jvm-compressor-benchmark/results/canterbury/compress-2013-06-07/index.html)
+    * [Uncompress](http://ning.github.com/jvm-compressor-benchmark/results/canterbury/uncompress-2013-06-07/index.html)
 * Older
     * 2011/11: [Compress](http://ning.github.com/jvm-compressor-benchmark/results/canterbury-compress-2011-11-24/index.html) / [Uncompress](http://ning.github.com/jvm-compressor-benchmark/results/canterbury-uncompress-2011-11-24/index.html) / [Roundtrip](http://ning.github.com/jvm-compressor-benchmark/results/canterbury-roundtrip-2011-11-24/index.html)
 
