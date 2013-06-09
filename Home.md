@@ -88,7 +88,7 @@ NOTE: although the measurements have "TPS" in them, the actual unit for second b
 ### Silesia
 
 * Current results (2013/06) -- 2.5GHz mini-Mac, Java7
-    * [Compress](http://ning.github.com/jvm-compressor-benchmark/results/silesia/compress-2013-06-09/index.html)
+    * [Compress](http://ning.github.com/jvm-compressor-benchmark/results/silesia/compress-2013-06-09/index.html) / [Uncompress](http://ning.github.com/jvm-compressor-benchmark/results/silesia/uncompress-2013-06-09/index.html)
 
 ### Maximum Compress
 
