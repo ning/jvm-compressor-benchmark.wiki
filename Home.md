@@ -52,7 +52,8 @@ We have tried to make use of existing de-facto standard test suites, including:
 
 * [Calgary corpus](http://corpus.canterbury.ac.nz/descriptions/#calgary): 18 test files from
 * [Canterbury corpus](http://corpus.canterbury.ac.nz/descriptions/#cantrbry): 11 test files
-* [Maximum Compression](http://www.maximumcompression.com): 10 test files
+* [Silesia](http://www.data-compression.info/Corpora/SilesiaCorpus/)
+* [Maximum Compression](http://www.maximumcompression.com): 10 test files -- typically "hard to compress" files
 * [QuickLZ](http://www.quicklz.com/bench.html): 5 test files ("NotTheMusic.mp4" was left out as pathological case which skews decompress speed; and is already covered by samples in other data sets)
 
 ## Results
@@ -84,6 +85,11 @@ NOTE: although the measurements have "TPS" in them, the actual unit for second b
 * Older
     * 2011/11: [Compress](http://ning.github.com/jvm-compressor-benchmark/results/canterbury-compress-2011-11-24/index.html) / [Uncompress](http://ning.github.com/jvm-compressor-benchmark/results/canterbury-uncompress-2011-11-24/index.html) / [Roundtrip](http://ning.github.com/jvm-compressor-benchmark/results/canterbury-roundtrip-2011-11-24/index.html)
 
+### Silesia
+
+* Current results (2013/06) -- 2.5GHz mini-Mac, Java7
+    * [Compress](http://ning.github.com/jvm-compressor-benchmark/results/silesia/compress-2013-06-09/index.html)
+
 ### Maximum Compress
 
 * Current results (2013/06) -- 2.5GHz mini-Mac, Java7
@@ -93,7 +99,7 @@ NOTE: although the measurements have "TPS" in them, the actual unit for second b
 
 ### QuickLZ
 
-* 2011-11-24
-   * [Compress](http://ning.github.com/jvm-compressor-benchmark/results/quicklz-compress-2011-11-24/index.html)
-   * [Uncompress](http://ning.github.com/jvm-compressor-benchmark/results/quicklz-uncompress-2011-11-24/index.html)
-   * [Roundtrip](http://ning.github.com/jvm-compressor-benchmark/results/quicklz-roundtrip-2011-11-24/index.html)
+* Current results (2013/06) -- 2.5GHz mini-Mac, Java7
+    * [Compress](http://ning.github.com/jvm-compressor-benchmark/results/quicklz/compress-2013-06-08/index.html) / [Uncompress](http://ning.github.com/jvm-compressor-benchmark/results/quicklz/uncompress-2013-06-08/index.html) / [Roundtrip](http://ning.github.com/jvm-compressor-benchmark/results/quicklz/roundtrip-2013-06-08/index.html)
+* Older
+    * 2011-11: [Compress](http://ning.github.com/jvm-compressor-benchmark/results/quicklz-compress-2011-11-24/index.html) / [Uncompress](http://ning.github.com/jvm-compressor-benchmark/results/quicklz-uncompress-2011-11-24/index.html) / [Roundtrip](http://ning.github.com/jvm-compressor-benchmark/results/quicklz-roundtrip-2011-11-24/index.html)
