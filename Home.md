@@ -52,7 +52,7 @@ We have tried to make use of existing de-facto standard test suites, including:
 
 * [Calgary corpus](http://corpus.canterbury.ac.nz/descriptions/#calgary): 18 test files from
 * [Canterbury corpus](http://corpus.canterbury.ac.nz/descriptions/#cantrbry): 11 test files
-* [Silesia](http://www.data-compression.info/Corpora/SilesiaCorpus/)
+* [Silesia](http://www.data-compression.info/Corpora/SilesiaCorpus/): 12 test files
 * [Maximum Compression](http://www.maximumcompression.com): 10 test files -- typically "hard to compress" files
 * [QuickLZ](http://www.quicklz.com/bench.html): 5 test files ("NotTheMusic.mp4" was left out as pathological case which skews decompress speed; and is already covered by samples in other data sets)
 
@@ -88,7 +88,7 @@ NOTE: although the measurements have "TPS" in them, the actual unit for second b
 ### Silesia
 
 * Current results (2013/06) -- 2.5GHz mini-Mac, Java7
-    * [Compress](http://ning.github.com/jvm-compressor-benchmark/results/silesia/compress-2013-06-09/index.html) / [Uncompress](http://ning.github.com/jvm-compressor-benchmark/results/silesia/uncompress-2013-06-09/index.html)
+    * [Compress](http://ning.github.com/jvm-compressor-benchmark/results/silesia/compress-2013-06-09/index.html) / [Uncompress](http://ning.github.com/jvm-compressor-benchmark/results/silesia/uncompress-2013-06-09/index.html) / [Roundtrip](http://ning.github.com/jvm-compressor-benchmark/results/silesia/roundtrip-2013-06-09/index.html)
 
 ### Maximum Compress
 
