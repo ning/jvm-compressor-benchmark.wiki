@@ -86,10 +86,10 @@ NOTE: although the measurements have "TPS" in them, the actual unit for second b
 
 ### Maximum Compress
 
-* 2011-11-24
-   * [Compress](http://ning.github.com/jvm-compressor-benchmark/results/maxcomp-compress-2011-11-24/index.html)
-   * [Uncompress](http://ning.github.com/jvm-compressor-benchmark/results/maxcomp-uncompress-2011-11-24/index.html)
-   * [Roundtrip](http://ning.github.com/jvm-compressor-benchmark/results/maxcomp-roundtrip-2011-11-24/index.html)
+* Current results (2013/06) -- 2.5GHz mini-Mac, Java7
+    * [Compress](http://ning.github.com/jvm-compressor-benchmark/results/maxcomp/compress-2013-06-08/index.html) / [Uncompress](http://ning.github.com/jvm-compressor-benchmark/results/maxcomp/uncompress-2013-06-08/index.html) / [Roundtrip](http://ning.github.com/jvm-compressor-benchmark/results/maxcomp/roundtrip-2013-06-08/index.html)
+* Older
+    * 2011-11: [Compress](http://ning.github.com/jvm-compressor-benchmark/results/maxcomp-compress-2011-11-24/index.html) / [Uncompress](http://ning.github.com/jvm-compressor-benchmark/results/maxcomp-uncompress-2011-11-24/index.html) / [Roundtrip](http://ning.github.com/jvm-compressor-benchmark/results/maxcomp-roundtrip-2011-11-24/index.html)
 
 ### QuickLZ
 
