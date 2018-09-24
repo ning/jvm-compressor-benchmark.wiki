@@ -23,7 +23,7 @@ Currently the following codecs are included in the distribution:
         * note: due to API impedance, full buffering is done; so implementation is bit sub-optimal. However, since this is a slow algorithm/codec (relatively speaking), its effects should not be drastic.
    * [LZMA-java](https://github.com/jponge/lzma-java) (streaming)
        * note: since no faster than native version, not included in standard results
-* [LZO-java](https://github.com/Karmasphere/lzo-java) (streaming, may add block)
+* [LZO-java](https://github.com/shevek/lzo-java) (streaming, may add block)
  * note: not the 'original' codec by Oberhumer, as it only has Java decompressor
 * LZ4:
     * JNI-based [native LZ4](http://code.google.com/p/lz4/) (block mode) - 1.1.0
