@@ -16,15 +16,15 @@ Currently the following codecs are included in the distribution:
 * Gzip: JDK, [JCraft](http://www.jcraft.com/jzlib/) (streaming mode)
 * [Bzip2 from commons-compression](http://commons.apache.org/compress/) (streaming mode)
 * Snappy:
- * [Snappy-Java](http://code.google.com/p/snappy-java/) (Java JNI wrapper over [native Snappy] (http://code.google.com/p/snappy/)) (block mode tested, streaming available) - 1.0.5
- * [Snappy by Iq80](https://github.com/dain/snappy) (Pure Java implementation) (block and streaming modes) - 0.3
+    * [Snappy-Java](http://code.google.com/p/snappy-java/) (Java JNI wrapper over [native Snappy] (http://code.google.com/p/snappy/)) (block mode tested, streaming available) - 1.0.5
+    * [Snappy by Iq80](https://github.com/dain/snappy) (Pure Java implementation) (block and streaming modes) - 0.3
 * LZMA:
- * [LZMA by 7zip](http://www.7-zip.org/sdk.html) by 7zip (block mode)
+    * [LZMA by 7zip](http://www.7-zip.org/sdk.html) by 7zip (block mode)
         * note: due to API impedance, full buffering is done; so implementation is bit sub-optimal. However, since this is a slow algorithm/codec (relatively speaking), its effects should not be drastic.
-   * [LZMA-java](https://github.com/jponge/lzma-java) (streaming)
-       * note: since no faster than native version, not included in standard results
+    * [LZMA-java](https://github.com/jponge/lzma-java) (streaming)
+        * note: since no faster than native version, not included in standard results
 * [LZO-java](https://github.com/shevek/lzo-java) (streaming, may add block)
- * note: not the 'original' codec by Oberhumer, as it only has Java decompressor
+    * note: not the 'original' codec by Oberhumer, as it only has Java decompressor
 * LZ4:
     * JNI-based [native LZ4](http://code.google.com/p/lz4/) (block mode) - 1.1.0
     * Pure java [lz4-java](https://github.com/jpountz/lz4-java) (block mode) - 1.1.0
