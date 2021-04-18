@@ -81,25 +81,25 @@ NOTE: although the measurements have "TPS" in them, the actual unit for second b
 ### Canterbury corpus
 
 * Current results (2013/06) -- 2.5GHz mini-Mac, Java7
-    * [Compress](http://ning.github.com/jvm-compressor-benchmark/results/canterbury/compress-2013-06-07/index.html) / [Uncompress](http://ning.github.com/jvm-compressor-benchmark/results/canterbury/uncompress-2013-06-07/index.html) / [Roundtrip](http://ning.github.com/jvm-compressor-benchmark/results/canterbury/roundtrip-2013-06-08/index.html)
+    * [Compress](http://ning.github.io/jvm-compressor-benchmark/results/canterbury/compress-2013-06-07/index.html) / [Uncompress](http://ning.github.io/jvm-compressor-benchmark/results/canterbury/uncompress-2013-06-07/index.html) / [Roundtrip](http://ning.github.io/jvm-compressor-benchmark/results/canterbury/roundtrip-2013-06-08/index.html)
 * Older
-    * 2011/11: [Compress](http://ning.github.com/jvm-compressor-benchmark/results/canterbury-compress-2011-11-24/index.html) / [Uncompress](http://ning.github.com/jvm-compressor-benchmark/results/canterbury-uncompress-2011-11-24/index.html) / [Roundtrip](http://ning.github.com/jvm-compressor-benchmark/results/canterbury-roundtrip-2011-11-24/index.html)
+    * 2011/11: [Compress](http://ning.github.io/jvm-compressor-benchmark/results/canterbury-compress-2011-11-24/index.html) / [Uncompress](http://ning.github.io/jvm-compressor-benchmark/results/canterbury-uncompress-2011-11-24/index.html) / [Roundtrip](http://ning.github.io/jvm-compressor-benchmark/results/canterbury-roundtrip-2011-11-24/index.html)
 
 ### Silesia
 
 * Current results (2013/06) -- 2.5GHz mini-Mac, Java7
-    * [Compress](http://ning.github.com/jvm-compressor-benchmark/results/silesia/compress-2013-06-09/index.html) / [Uncompress](http://ning.github.com/jvm-compressor-benchmark/results/silesia/uncompress-2013-06-09/index.html) / [Roundtrip](http://ning.github.com/jvm-compressor-benchmark/results/silesia/roundtrip-2013-06-09/index.html)
+    * [Compress](http://ning.github.io/jvm-compressor-benchmark/results/silesia/compress-2013-06-09/index.html) / [Uncompress](http://ning.github.io/jvm-compressor-benchmark/results/silesia/uncompress-2013-06-09/index.html) / [Roundtrip](http://ning.github.io/jvm-compressor-benchmark/results/silesia/roundtrip-2013-06-09/index.html)
 
 ### Maximum Compress
 
 * Current results (2013/06) -- 2.5GHz mini-Mac, Java7
-    * [Compress](http://ning.github.com/jvm-compressor-benchmark/results/maxcomp/compress-2013-06-08/index.html) / [Uncompress](http://ning.github.com/jvm-compressor-benchmark/results/maxcomp/uncompress-2013-06-08/index.html) / [Roundtrip](http://ning.github.com/jvm-compressor-benchmark/results/maxcomp/roundtrip-2013-06-08/index.html)
+    * [Compress](http://ning.github.io/jvm-compressor-benchmark/results/maxcomp/compress-2013-06-08/index.html) / [Uncompress](http://ning.github.io/jvm-compressor-benchmark/results/maxcomp/uncompress-2013-06-08/index.html) / [Roundtrip](http://ning.github.io/jvm-compressor-benchmark/results/maxcomp/roundtrip-2013-06-08/index.html)
 * Older
-    * 2011-11: [Compress](http://ning.github.com/jvm-compressor-benchmark/results/maxcomp-compress-2011-11-24/index.html) / [Uncompress](http://ning.github.com/jvm-compressor-benchmark/results/maxcomp-uncompress-2011-11-24/index.html) / [Roundtrip](http://ning.github.com/jvm-compressor-benchmark/results/maxcomp-roundtrip-2011-11-24/index.html)
+    * 2011-11: [Compress](http://ning.github.io/jvm-compressor-benchmark/results/maxcomp-compress-2011-11-24/index.html) / [Uncompress](http://ning.github.io/jvm-compressor-benchmark/results/maxcomp-uncompress-2011-11-24/index.html) / [Roundtrip](http://ning.github.io/jvm-compressor-benchmark/results/maxcomp-roundtrip-2011-11-24/index.html)
 
 ### QuickLZ
 
 * Current results (2013/06) -- 2.5GHz mini-Mac, Java7
-    * [Compress](http://ning.github.com/jvm-compressor-benchmark/results/quicklz/compress-2013-06-08/index.html) / [Uncompress](http://ning.github.com/jvm-compressor-benchmark/results/quicklz/uncompress-2013-06-08/index.html) / [Roundtrip](http://ning.github.com/jvm-compressor-benchmark/results/quicklz/roundtrip-2013-06-08/index.html)
+    * [Compress](http://ning.github.io/jvm-compressor-benchmark/results/quicklz/compress-2013-06-08/index.html) / [Uncompress](http://ning.github.io/jvm-compressor-benchmark/results/quicklz/uncompress-2013-06-08/index.html) / [Roundtrip](http://ning.github.io/jvm-compressor-benchmark/results/quicklz/roundtrip-2013-06-08/index.html)
 * Older
-    * 2011-11: [Compress](http://ning.github.com/jvm-compressor-benchmark/results/quicklz-compress-2011-11-24/index.html) / [Uncompress](http://ning.github.com/jvm-compressor-benchmark/results/quicklz-uncompress-2011-11-24/index.html) / [Roundtrip](http://ning.github.com/jvm-compressor-benchmark/results/quicklz-roundtrip-2011-11-24/index.html)
+    * 2011-11: [Compress](http://ning.github.io/jvm-compressor-benchmark/results/quicklz-compress-2011-11-24/index.html) / [Uncompress](http://ning.github.io/jvm-compressor-benchmark/results/quicklz-uncompress-2011-11-24/index.html) / [Roundtrip](http://ning.github.io/jvm-compressor-benchmark/results/quicklz-roundtrip-2011-11-24/index.html)
